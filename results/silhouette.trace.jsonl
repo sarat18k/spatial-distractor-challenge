@@ -1,95 +1,95 @@
-{"seq": 0, "t": 0.0764, "seed": 101, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
-{"seq": 1, "t": 0.1364, "seed": 101, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
-{"seq": 2, "t": 0.1685, "seed": 101, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
-{"seq": 3, "t": 0.2012, "seed": 101, "tool": "board_image_png", "args": {}, "result": {"bytes": 589715}, "cost": 1, "calls_used": 2}
-{"seq": 4, "t": 0.4142, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
-{"seq": 5, "t": 0.5525, "seed": 101, "tool": "try_fit", "args": {"piece_id": 4, "x": 438.0, "y": 347.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
-{"seq": 6, "t": 0.5525, "seed": 101, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 7, "t": 0.6683, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 8, "t": 0.6754, "seed": 101, "tool": "try_fit", "args": {"piece_id": 5, "x": 352.0, "y": 271.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
-{"seq": 9, "t": 0.6754, "seed": 101, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 10, "t": 0.7719, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 11, "t": 0.7843, "seed": 101, "tool": "try_fit", "args": {"piece_id": 0, "x": 426.0, "y": 202.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
-{"seq": 12, "t": 0.7843, "seed": 101, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 13, "t": 0.854, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 14, "t": 0.8625, "seed": 101, "tool": "try_fit", "args": {"piece_id": 1, "x": 499.0, "y": 274.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
-{"seq": 15, "t": 0.8625, "seed": 101, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 16, "t": 0.9065, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 17, "t": 0.9083, "seed": 101, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 18, "t": 0.9083, "seed": 101, "tool": "submit_distractors", "args": {"ids": [2, 3]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
-{"seq": 0, "t": 0.076, "seed": 202, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
-{"seq": 1, "t": 0.1179, "seed": 202, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
-{"seq": 2, "t": 0.1483, "seed": 202, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
-{"seq": 3, "t": 0.1819, "seed": 202, "tool": "board_image_png", "args": {}, "result": {"bytes": 589150}, "cost": 1, "calls_used": 2}
-{"seq": 4, "t": 0.3888, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
-{"seq": 5, "t": 0.5268, "seed": 202, "tool": "try_fit", "args": {"piece_id": 5, "x": 356.0, "y": 302.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
-{"seq": 6, "t": 0.5268, "seed": 202, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 7, "t": 0.6436, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 8, "t": 0.657, "seed": 202, "tool": "try_fit", "args": {"piece_id": 2, "x": 397.0, "y": 216.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
-{"seq": 9, "t": 0.657, "seed": 202, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 10, "t": 0.7481, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 11, "t": 0.7563, "seed": 202, "tool": "try_fit", "args": {"piece_id": 1, "x": 495.0, "y": 233.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
-{"seq": 12, "t": 0.7563, "seed": 202, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 13, "t": 0.8271, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 14, "t": 0.8337, "seed": 202, "tool": "try_fit", "args": {"piece_id": 3, "x": 469.0, "y": 331.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
-{"seq": 15, "t": 0.8337, "seed": 202, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 16, "t": 0.88, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 17, "t": 0.8815, "seed": 202, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 18, "t": 0.8816, "seed": 202, "tool": "submit_distractors", "args": {"ids": [0, 4]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
-{"seq": 0, "t": 0.129, "seed": 303, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
-{"seq": 1, "t": 0.1741, "seed": 303, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
-{"seq": 2, "t": 0.2065, "seed": 303, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
-{"seq": 3, "t": 0.2413, "seed": 303, "tool": "board_image_png", "args": {}, "result": {"bytes": 586503}, "cost": 1, "calls_used": 2}
-{"seq": 4, "t": 0.4397, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
-{"seq": 5, "t": 0.5725, "seed": 303, "tool": "try_fit", "args": {"piece_id": 3, "x": 370.0, "y": 231.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
-{"seq": 6, "t": 0.5725, "seed": 303, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 7, "t": 0.68, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 8, "t": 0.6883, "seed": 303, "tool": "try_fit", "args": {"piece_id": 5, "x": 396.0, "y": 335.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
-{"seq": 9, "t": 0.6883, "seed": 303, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 10, "t": 0.7776, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 11, "t": 0.7864, "seed": 303, "tool": "try_fit", "args": {"piece_id": 0, "x": 502.0, "y": 342.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
-{"seq": 12, "t": 0.7865, "seed": 303, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 13, "t": 0.8569, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 14, "t": 0.8636, "seed": 303, "tool": "try_fit", "args": {"piece_id": 2, "x": 477.0, "y": 242.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
-{"seq": 15, "t": 0.8636, "seed": 303, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 16, "t": 0.9092, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 17, "t": 0.9107, "seed": 303, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 18, "t": 0.9108, "seed": 303, "tool": "submit_distractors", "args": {"ids": [1, 4]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
-{"seq": 0, "t": 0.0729, "seed": 404, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
-{"seq": 1, "t": 0.1168, "seed": 404, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
-{"seq": 2, "t": 0.147, "seed": 404, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
-{"seq": 3, "t": 0.18, "seed": 404, "tool": "board_image_png", "args": {}, "result": {"bytes": 587568}, "cost": 1, "calls_used": 2}
-{"seq": 4, "t": 0.3773, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
-{"seq": 5, "t": 0.5096, "seed": 404, "tool": "try_fit", "args": {"piece_id": 1, "x": 403.0, "y": 344.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
-{"seq": 6, "t": 0.5096, "seed": 404, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 7, "t": 0.6221, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 8, "t": 0.6309, "seed": 404, "tool": "try_fit", "args": {"piece_id": 2, "x": 502.0, "y": 327.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
-{"seq": 9, "t": 0.6309, "seed": 404, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 10, "t": 0.7234, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 11, "t": 0.7314, "seed": 404, "tool": "try_fit", "args": {"piece_id": 0, "x": 372.0, "y": 242.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
-{"seq": 12, "t": 0.7314, "seed": 404, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 13, "t": 0.8052, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 14, "t": 0.8137, "seed": 404, "tool": "try_fit", "args": {"piece_id": 4, "x": 484.0, "y": 233.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
-{"seq": 15, "t": 0.8137, "seed": 404, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 16, "t": 0.864, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 17, "t": 0.8658, "seed": 404, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 18, "t": 0.8658, "seed": 404, "tool": "submit_distractors", "args": {"ids": [3, 5]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
-{"seq": 0, "t": 0.0685, "seed": 505, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
-{"seq": 1, "t": 0.1097, "seed": 505, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
-{"seq": 2, "t": 0.1455, "seed": 505, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
-{"seq": 3, "t": 0.178, "seed": 505, "tool": "board_image_png", "args": {}, "result": {"bytes": 585312}, "cost": 1, "calls_used": 2}
-{"seq": 4, "t": 0.3915, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
-{"seq": 5, "t": 0.5286, "seed": 505, "tool": "try_fit", "args": {"piece_id": 5, "x": 466.0, "y": 324.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
-{"seq": 6, "t": 0.5287, "seed": 505, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 7, "t": 0.6387, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
-{"seq": 8, "t": 0.6464, "seed": 505, "tool": "try_fit", "args": {"piece_id": 0, "x": 369.0, "y": 327.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
-{"seq": 9, "t": 0.6464, "seed": 505, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 10, "t": 0.7337, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
-{"seq": 11, "t": 0.7406, "seed": 505, "tool": "try_fit", "args": {"piece_id": 3, "x": 502.0, "y": 239.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
-{"seq": 12, "t": 0.7406, "seed": 505, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 13, "t": 0.8057, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
-{"seq": 14, "t": 0.8145, "seed": 505, "tool": "try_fit", "args": {"piece_id": 4, "x": 381.0, "y": 217.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
-{"seq": 15, "t": 0.8145, "seed": 505, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 16, "t": 0.8575, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 17, "t": 0.8596, "seed": 505, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
-{"seq": 18, "t": 0.8596, "seed": 505, "tool": "submit_distractors", "args": {"ids": [1, 2]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
+{"seq": 0, "t": 0.0875, "seed": 101, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
+{"seq": 1, "t": 4.8854, "seed": 101, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
+{"seq": 2, "t": 4.9206, "seed": 101, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
+{"seq": 3, "t": 4.9608, "seed": 101, "tool": "board_image_png", "args": {}, "result": {"bytes": 589715}, "cost": 1, "calls_used": 2}
+{"seq": 4, "t": 5.2726, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
+{"seq": 5, "t": 6.8747, "seed": 101, "tool": "try_fit", "args": {"piece_id": 4, "x": 438.0, "y": 347.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
+{"seq": 6, "t": 6.8747, "seed": 101, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 7, "t": 7.039, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 8, "t": 8.8932, "seed": 101, "tool": "try_fit", "args": {"piece_id": 5, "x": 352.0, "y": 271.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
+{"seq": 9, "t": 8.8932, "seed": 101, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 10, "t": 8.9974, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 11, "t": 11.323, "seed": 101, "tool": "try_fit", "args": {"piece_id": 0, "x": 426.0, "y": 202.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
+{"seq": 12, "t": 11.323, "seed": 101, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 13, "t": 11.4002, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 14, "t": 12.5421, "seed": 101, "tool": "try_fit", "args": {"piece_id": 1, "x": 499.0, "y": 274.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
+{"seq": 15, "t": 12.5422, "seed": 101, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 16, "t": 12.6018, "seed": 101, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 17, "t": 14.5057, "seed": 101, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 18, "t": 14.5057, "seed": 101, "tool": "submit_distractors", "args": {"ids": [2, 3]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
+{"seq": 0, "t": 0.0866, "seed": 202, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
+{"seq": 1, "t": 0.9814, "seed": 202, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
+{"seq": 2, "t": 1.0197, "seed": 202, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
+{"seq": 3, "t": 1.0577, "seed": 202, "tool": "board_image_png", "args": {}, "result": {"bytes": 589150}, "cost": 1, "calls_used": 2}
+{"seq": 4, "t": 1.3323, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
+{"seq": 5, "t": 3.1286, "seed": 202, "tool": "try_fit", "args": {"piece_id": 5, "x": 356.0, "y": 302.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
+{"seq": 6, "t": 3.1286, "seed": 202, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 7, "t": 3.3079, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 8, "t": 5.1038, "seed": 202, "tool": "try_fit", "args": {"piece_id": 2, "x": 397.0, "y": 216.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
+{"seq": 9, "t": 5.1038, "seed": 202, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 10, "t": 5.2209, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 11, "t": 6.3337, "seed": 202, "tool": "try_fit", "args": {"piece_id": 1, "x": 495.0, "y": 233.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
+{"seq": 12, "t": 6.3337, "seed": 202, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 13, "t": 6.4255, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 14, "t": 8.3201, "seed": 202, "tool": "try_fit", "args": {"piece_id": 3, "x": 469.0, "y": 331.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
+{"seq": 15, "t": 8.3202, "seed": 202, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 16, "t": 8.3828, "seed": 202, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 17, "t": 10.3797, "seed": 202, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 18, "t": 10.3797, "seed": 202, "tool": "submit_distractors", "args": {"ids": [0, 4]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
+{"seq": 0, "t": 0.0962, "seed": 303, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
+{"seq": 1, "t": 1.0429, "seed": 303, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
+{"seq": 2, "t": 1.0816, "seed": 303, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
+{"seq": 3, "t": 1.1172, "seed": 303, "tool": "board_image_png", "args": {}, "result": {"bytes": 586503}, "cost": 1, "calls_used": 2}
+{"seq": 4, "t": 1.343, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
+{"seq": 5, "t": 2.8102, "seed": 303, "tool": "try_fit", "args": {"piece_id": 3, "x": 370.0, "y": 231.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
+{"seq": 6, "t": 2.8102, "seed": 303, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 7, "t": 2.9503, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 8, "t": 4.5683, "seed": 303, "tool": "try_fit", "args": {"piece_id": 5, "x": 396.0, "y": 335.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
+{"seq": 9, "t": 4.5683, "seed": 303, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 10, "t": 4.7076, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 11, "t": 6.684, "seed": 303, "tool": "try_fit", "args": {"piece_id": 0, "x": 502.0, "y": 342.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
+{"seq": 12, "t": 6.684, "seed": 303, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 13, "t": 6.7841, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 14, "t": 8.0951, "seed": 303, "tool": "try_fit", "args": {"piece_id": 2, "x": 477.0, "y": 242.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
+{"seq": 15, "t": 8.0951, "seed": 303, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 16, "t": 8.1653, "seed": 303, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 17, "t": 10.0091, "seed": 303, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 18, "t": 10.0091, "seed": 303, "tool": "submit_distractors", "args": {"ids": [1, 4]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
+{"seq": 0, "t": 0.1021, "seed": 404, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
+{"seq": 1, "t": 0.9225, "seed": 404, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
+{"seq": 2, "t": 0.9634, "seed": 404, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
+{"seq": 3, "t": 1.0021, "seed": 404, "tool": "board_image_png", "args": {}, "result": {"bytes": 587568}, "cost": 1, "calls_used": 2}
+{"seq": 4, "t": 1.2678, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
+{"seq": 5, "t": 3.2522, "seed": 404, "tool": "try_fit", "args": {"piece_id": 1, "x": 403.0, "y": 344.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
+{"seq": 6, "t": 3.2522, "seed": 404, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 7, "t": 3.3954, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 8, "t": 4.5504, "seed": 404, "tool": "try_fit", "args": {"piece_id": 2, "x": 502.0, "y": 327.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
+{"seq": 9, "t": 4.5504, "seed": 404, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 10, "t": 4.678, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 11, "t": 6.4825, "seed": 404, "tool": "try_fit", "args": {"piece_id": 0, "x": 372.0, "y": 242.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
+{"seq": 12, "t": 6.4825, "seed": 404, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 13, "t": 6.5705, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 14, "t": 7.7512, "seed": 404, "tool": "try_fit", "args": {"piece_id": 4, "x": 484.0, "y": 233.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
+{"seq": 15, "t": 7.7512, "seed": 404, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 16, "t": 7.8091, "seed": 404, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 17, "t": 9.6235, "seed": 404, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 18, "t": 9.6236, "seed": 404, "tool": "submit_distractors", "args": {"ids": [3, 5]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}
+{"seq": 0, "t": 0.1008, "seed": 505, "tool": "remember", "args": {"key": "driver"}, "result": {}, "cost": 0, "calls_used": 0}
+{"seq": 1, "t": 1.1332, "seed": 505, "tool": "task", "args": {}, "result": {"n_pieces": 6}, "cost": 0, "calls_used": 0}
+{"seq": 2, "t": 1.1798, "seed": 505, "tool": "list_pieces", "args": {}, "result": {"ids": [0, 1, 2, 3, 4, 5]}, "cost": 1, "calls_used": 1}
+{"seq": 3, "t": 1.2209, "seed": 505, "tool": "board_image_png", "args": {}, "result": {"bytes": 585312}, "cost": 1, "calls_used": 2}
+{"seq": 4, "t": 1.512, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 2}
+{"seq": 5, "t": 2.9832, "seed": 505, "tool": "try_fit", "args": {"piece_id": 5, "x": 466.0, "y": 324.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 3}
+{"seq": 6, "t": 2.9832, "seed": 505, "tool": "remember", "args": {"key": "probe_1"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 7, "t": 3.1373, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 3}
+{"seq": 8, "t": 4.6475, "seed": 505, "tool": "try_fit", "args": {"piece_id": 0, "x": 369.0, "y": 327.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 4}
+{"seq": 9, "t": 4.6475, "seed": 505, "tool": "remember", "args": {"key": "probe_2"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 10, "t": 4.8176, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 4}
+{"seq": 11, "t": 6.1348, "seed": 505, "tool": "try_fit", "args": {"piece_id": 3, "x": 502.0, "y": 239.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 5}
+{"seq": 12, "t": 6.1348, "seed": 505, "tool": "remember", "args": {"key": "probe_3"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 13, "t": 6.2581, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 5}
+{"seq": 14, "t": 7.4099, "seed": 505, "tool": "try_fit", "args": {"piece_id": 4, "x": 381.0, "y": 217.0}, "result": {"snapped": true}, "cost": 1, "calls_used": 6}
+{"seq": 15, "t": 7.4099, "seed": 505, "tool": "remember", "args": {"key": "probe_4"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 16, "t": 7.4711, "seed": 505, "tool": "remember", "args": {"key": "hypothesis"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 17, "t": 9.1706, "seed": 505, "tool": "remember", "args": {"key": "submitted"}, "result": {}, "cost": 0, "calls_used": 6}
+{"seq": 18, "t": 9.1706, "seed": 505, "tool": "submit_distractors", "args": {"ids": [1, 2]}, "result": {"calls_used": 6}, "cost": 0, "calls_used": 6}

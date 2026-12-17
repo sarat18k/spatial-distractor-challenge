@@ -8,7 +8,7 @@ I rejected a grid probe (the baseline is exact but ~190 calls) and a pure vision
 
 ## Agent Harness
 
-LangGraph. `geometry_report`, `probe`, `refine_silhouettes`, and `submit_distractors` wrap the harness tools. The graph is a decide/act loop that stops when 4 pieces have snapped, suggestions run out, or the budget is nearly gone. With `OPENAI_API_KEY` set, gpt-4o (override with `OPENAI_MODEL`) chooses the next tool from `prompts/system.md` and sees one downscaled board image. Without a key, the same graph follows that prompt with a scripted decider. The trace records which one ran (`remember driver`). These sample results used the scripted decider.
+LangGraph. `geometry_report`, `probe`, `refine_silhouettes`, and `submit_distractors` wrap the harness tools. The graph is a decide/act loop that stops when 4 pieces have snapped, suggestions run out, or the budget is nearly gone. With `OPENAI_API_KEY` set, gpt-4o (override with `OPENAI_MODEL`) chooses the next tool from `prompts/system.md` and sees one downscaled board image. Without a key, the same graph follows that prompt with a scripted decider. The trace records which one ran (`remember driver`). The checked-in sample trace was produced with `OPENAI_API_KEY` set, so gpt-4o chose each tool.
 
 Fixed code owns pixels, budget guards, and the rule that a snapped id cannot be submitted as a distractor. The decider owns which drop to try and when to stop.
 
@@ -26,7 +26,7 @@ The model context is the system prompt, the latest status line (snaps, next drop
 python -m harness.evaluate --agent distractor_agent.agent:SilhouetteAgent
 ```
 
-`results/silhouette.json`, `results/silhouette.trace.jsonl`. Public sample seeds (not the grading set): accuracy 1.0, mean calls 6, mean 0.80s, over-budget 0, errors 0. Each trace is task, list, board, four snapping probes, submit. The two distractors are never probed.
+`results/silhouette.json`, `results/silhouette.trace.jsonl`. Public sample seeds (not the grading set), driven by gpt-4o: accuracy 1.0, mean calls 6, mean 10.6s, over-budget 0, errors 0. Each trace is task, list, board, four snapping probes, submit. The two distractors are never probed.
 
 ## Failure Mode
 

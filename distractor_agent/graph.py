@@ -34,6 +34,20 @@ class GraphState(TypedDict):
     steps: int
 
 
+def _for_model(messages: list) -> list:
+    """Keep the system prompt and a tail that never starts on a tool result.
+
+    OpenAI rejects a tool message that is not the reply to the assistant
+    message that requested it. A naive slice drops that assistant message.
+    """
+    if len(messages) <= 16:
+        return list(messages)
+    start = len(messages) - 10
+    while start > 2 and isinstance(messages[start], ToolMessage):
+        start -= 1
+    return list(messages[:2]) + list(messages[start:])
+
+
 def run_episode(tools: ToolsProxy) -> List[int]:
     episode = Episode(tools)
     system = load_system_prompt()
@@ -88,12 +102,18 @@ def run_episode(tools: ToolsProxy) -> List[int]:
                 }],
             )
             return {"messages": [message], "steps": steps}
-        # Keep the system prompt, the original instruction, and the recent turns.
-        history = state["messages"]
-        head = history[:2]
-        tail = history[-10:]
-        trimmed = head + [m for m in tail if m not in head]
-        ai = llm.invoke(trimmed)
+        # Keep the system prompt and a tail that still contains each tool call.
+        try:
+            ai = llm.invoke(_for_model(state["messages"]))
+        except Exception as exc:
+            # The probes already recorded are ground truth. Submit them rather
+            # than lose the episode to a context formatting error.
+            episode.submit(episode._guess())
+            return {
+                "messages": [AIMessage(content=f"Model call failed ({type(exc).__name__}). Submitted the snap-based guess.")],
+                "submitted": True,
+                "steps": steps,
+            }
         if not getattr(ai, "tool_calls", None):
             return {
                 "messages": [ai, HumanMessage(content="Call a tool. " + episode._status())],
