@@ -4,7 +4,9 @@ __pycache__/
 venv/
 env/
 .pytest_cache/
-results/
+results/*
+!results/silhouette.json
+!results/silhouette.trace.jsonl
 *.png
 !game/**/*.png
 .DS_Store

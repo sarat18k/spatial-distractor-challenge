@@ -5,8 +5,11 @@ pytest>=8.0
 playwright==1.44.0
 Pillow>=10.0
 
-# Bring your own agent framework — pick ONE (not installed here):
-#   google-adk          # Google Agent Development Kit
-#   langgraph           # LangGraph
-#   deepagents          # Deep Agents
-# ...plus whatever model SDK you use (e.g. anthropic, openai, google-generativeai).
+# Agent framework (LangGraph) and the model SDK. The key is read from the environment.
+langgraph>=1.0
+langchain-core>=0.3
+langchain-openai>=0.2
+
+# Local shape perception. The model decides which probes to spend; these do the pixels.
+numpy>=1.26
+scipy>=1.11
